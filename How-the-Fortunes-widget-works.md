@@ -1,3 +1,7 @@
+## Building a widget
+
+Want to build a widget for the Dashboard? It isn't super hard and the text below adds on the [basic information in the readme](https://github.com/nextcloud/dashboard/blob/master/README.md) to get you started.
+
 The Fortunes app is made of few files:
 
 - The [WidgetClass](https://github.com/nextcloud/dashboard/blob/master/lib/Widgets/FortunesWidget.php)
